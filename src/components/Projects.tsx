@@ -4,6 +4,9 @@ import { Badge } from "./ui/badge";
 import { ExternalLink, Github } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { motion } from "motion/react";
+const engagementImage = "/engagement.png";
+const ecommerceImage = "/ecommerce.jpg";
+const rapBattleImage = "/rapBattle.png";
 
 
 
@@ -12,7 +15,7 @@ export function Projects() {
   const [showAll, setShowAll] = useState(false);
 
   const projects = [
-    { title: "E-Commerce Platform", description: "A full-stack e-commerce solution with user authentication, payment processing, and admin dashboard. Built with React, Node.js, and Stripe integration.", image:"/ecommerce.jpg", technologies: ["React", "Node.js", "MongoDB", "Stripe"], liveUrl: "#", githubUrl: "#" }, 
+    { title: "E-Commerce Platform", description: "A full-stack e-commerce solution with user authentication, payment processing, and admin dashboard. Built with React, Node.js, and Stripe integration.", image:ecommerceImage, technologies: ["React", "Node.js", "MongoDB", "Stripe"], liveUrl: "#", githubUrl: "#" }, 
     { title: "Weather Dashboard", description: "A beautiful weather application with location-based forecasts, interactive maps, and detailed weather analytics. Responsive design for all devices.", image: "https://images.unsplash.com/photo-1705077031869-51b60754302a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWF0aGVyJTIwbW9iaWxlJTIwYXBwfGVufDF8fHx8MTc2MDcyODEwNHww&ixlib=rb-4.1.0&q=80&w=1080", technologies: ["React", "TypeScript", "OpenWeather API", "Chart.js"], liveUrl: "#", githubUrl: "#" },
     { title: "Portfolio Website", description: "A modern, responsive portfolio website for a creative agency. Features smooth animations, optimized performance, and CMS integration.", image: "https://images.unsplash.com/photo-1760071744047-5542cbfda184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHBvcnRmb2xpbyUyMGRlc2lnbnxlbnwxfHx8fDE3NjA3MjgxMDR8MA&ixlib=rb-4.1.0&q=80&w=1080", technologies: ["React", "Sanity CMS", "Motion", "Vercel"], liveUrl: "#", githubUrl: "#" },
     { title: "Learning Management System", description: "An educational platform with course management, video streaming, progress tracking, and interactive quizzes. Built for online education.", image: "https://images.unsplash.com/photo-1588912914074-b93851ff14b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBsZWFybmluZyUyMHBsYXRmb3JtfGVufDF8fHx8MTc2MDcxOTgxNHww&ixlib=rb-4.1.0&q=80&w=1080", technologies: ["React", "Django", "PostgreSQL", "AWS S3"], liveUrl: "#", githubUrl: "#" }, 
@@ -49,7 +52,7 @@ export function Projects() {
       description:
         "Dental clinic management app for handling appointments, complaints, and automated notifications.",
       technologies: ["Laravel", "MySQL", "JavaScript", "Bootstrap"],
-      image: "/engagement.jpg",
+      image: engagementImage,
       liveUrl: "#",
       githubUrl: "#",
     },
@@ -58,7 +61,7 @@ export function Projects() {
       description:
         "Live-streaming app for rap enthusiasts; includes REST APIs, admin panel, and Firebase push notifications.",
       technologies: ["Laravel", "MySQL", "Firebase", "Ajax", "Bootstrap"],
-      image: "/rapBattle.jpg",
+      image:rapBattleImage,
       liveUrl: "#",
       githubUrl: "#",
     },

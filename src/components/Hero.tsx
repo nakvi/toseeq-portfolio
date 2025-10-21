@@ -1,7 +1,7 @@
 import { Button } from "./ui/button";
 import { ArrowRight, Download, Github, Linkedin, Mail } from "lucide-react";
 import { motion } from "motion/react";
-
+const profileImage = "/profile.jpg";
 
 export function Hero() {
   const scrollToSection = (sectionId: string) => {
@@ -112,7 +112,7 @@ export function Hero() {
 
                   {/* Profile image */}
                   <img
-                    src="/profile.jpg"
+                     src={profileImage}
                     alt="Tosseq Naqvi"
                     style={{ width: "70%", height: "auto" }}
                     className="object-cover object-center mx-auto rounded-full"
