@@ -1,7 +1,7 @@
 import { Button } from "./ui/button";
 import { ArrowRight, Download, Github, Linkedin, Mail } from "lucide-react";
 import { motion } from "motion/react";
-import profileImage from "../../public/profile.jpg";
+
 
 export function Hero() {
   const scrollToSection = (sectionId: string) => {
@@ -82,7 +82,7 @@ export function Hero() {
                   <Linkedin className="h-5 w-5" />
                 </a>
                 <a
-                  href="mailto:alex@example.com"
+                  href="mailto:stnaqvi9@gmail.com"
                   className="w-12 h-12 rounded-lg glass-effect flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-300 border border-border"
                 >
                   <Mail className="h-5 w-5" />
@@ -112,7 +112,7 @@ export function Hero() {
 
                   {/* Profile image */}
                   <img
-                    src={profileImage}
+                    src="/profile.jpg"
                     alt="Tosseq Naqvi"
                     style={{ width: "70%", height: "auto" }}
                     className="object-cover object-center mx-auto rounded-full"
