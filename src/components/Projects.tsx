@@ -4,9 +4,9 @@ import { Badge } from "./ui/badge";
 import { ExternalLink, Github } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { motion } from "motion/react";
-import engagementImage from "./assets/engagement.png";
-import ecommerceImage from "./assets/ecommerce.jpg";
-import rapBattleImage from "./assets/rapBattle.png";
+import engagementImage from "../../public/engagement.png";
+import ecommerceImage from "../../public/ecommerce.jpg";
+import rapBattleImage from "../../public/rapBattle.png";
 
 
 

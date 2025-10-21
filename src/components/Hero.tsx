@@ -1,7 +1,7 @@
 import { Button } from "./ui/button";
 import { ArrowRight, Download, Github, Linkedin, Mail } from "lucide-react";
 import { motion } from "motion/react";
-import profileImage from "./assets/profile.jpg";
+import profileImage from "../../public/profile.jpg";
 
 export function Hero() {
   const scrollToSection = (sectionId: string) => {
