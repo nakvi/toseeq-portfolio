@@ -112,7 +112,7 @@ export function Hero() {
 
                   {/* Profile image */}
                   <img
-                     src={profileImage}
+                     src="/profile.jpg"
                     alt="Tosseq Naqvi"
                     style={{ width: "70%", height: "auto" }}
                     className="object-cover object-center mx-auto rounded-full"
