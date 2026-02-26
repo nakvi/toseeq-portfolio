@@ -31,7 +31,7 @@ export function Hero() {
                 <h1 className="text-6xl md:text-7xl font-bold text-foreground leading-tight">
                   I'm <span className="text-primary glitch-effect">Tosseq</span>
                   <br />
-                  <span className="text-5xl md:text-6xl text-muted-foreground">Naqvi</span>
+                  {/* <span className="text-5xl md:text-6xl text-muted-foreground">Naqvi</span> */}
                 </h1>
               </div>
 
@@ -126,7 +126,7 @@ export function Hero() {
                 {/* Stats badge - positioned outside */}
                 <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 glass-effect border border-primary/30 rounded-full px-6 py-3 backdrop-blur-md bg-background/80 hover:border-primary/60 transition-all duration-300 group z-10">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-primary">10+</div>
+                    <div className="text-2xl font-bold text-primary">100+</div>
                     <div className="text-xs text-muted-foreground whitespace-nowrap">Projects Completed</div>
                   </div>
                   {/* Glow on hover */}
